@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Prompt Counselor"
+  short_description: "澄清需求与卡点，并打包成给旗舰模型的设计简报提示词。"
+  default_prompt: "Use $prompt-counselor to clarify my vague requirement or package a stuck project into a prompt for a stronger model."
